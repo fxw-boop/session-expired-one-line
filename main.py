@@ -11,10 +11,12 @@ from pathlib import Path
 
 # One line, well under the 199-character cap. Economy is part of
 # the brief, so the notice itself is compressed to two words and
-# every remaining word is spent on the loss.
+# every remaining word is spent on the loss. No "please": after
+# deleting someone's work, politeness would only soften the blow
+# the joke is supposed to land.
 NOTICE = (
     "Session expired: 47 minutes of unsaved work were just a rehearsal. "
-    "Please log in again and perform it all from memory."
+    "Log in again and perform it all from memory."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
